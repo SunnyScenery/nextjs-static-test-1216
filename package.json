@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "omega-build": "next build && @omega-next-adapter 2>/dev/null"
   },
   "dependencies": {
     "next": "16.0.8",
